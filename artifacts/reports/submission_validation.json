@@ -1,0 +1,31 @@
+{
+  "answer_csv": {
+    "file": "answer.csv",
+    "n_requests": 31038,
+    "size_bytes": 4153833,
+    "size_mb": 3.9614,
+    "total_recommended_items": 310373,
+    "avg_items_per_request": 9.9998,
+    "empty_requests": 0,
+    "non_catalog_violations": 0,
+    "microcat_region_violations": 0,
+    "anchor_self_violations": 0,
+    "messaged_violations": 0,
+    "passed": true
+  },
+  "answer_extra_csv": {
+    "file": "answer_extra.csv",
+    "n_requests": 539098,
+    "size_bytes": 72145841,
+    "size_mb": 68.8036,
+    "total_recommended_items": 5390894,
+    "avg_items_per_request": 9.9998,
+    "empty_requests": 1,
+    "non_catalog_violations": 0,
+    "microcat_region_violations": 0,
+    "anchor_self_violations": 0,
+    "messaged_violations": 0,
+    "passed": true
+  },
+  "subset_exact_match": true
+}

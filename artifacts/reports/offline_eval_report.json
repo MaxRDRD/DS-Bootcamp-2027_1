@@ -1,0 +1,186 @@
+{
+  "splits": {
+    "train_cutoff_hours": -48,
+    "val_cutoff_hours": -24,
+    "train_queries_total": 34996,
+    "train_rows_with_pos": 1458320,
+    "train_groups_with_pos": 15695,
+    "val_queries_total": 34991,
+    "val_rows_total": 3271213
+  },
+  "stage1_recall_train": {
+    "avg_candidates_per_query": 93.0,
+    "recall@100_total": 0.346978,
+    "recall_g1_user_hist": 0.236225,
+    "recall_g2_i2i_anchor": 0.234528,
+    "recall_g3_i2i_user_recent": 0.212205,
+    "recall_g4_pop_location": 0.055089,
+    "recall_g4_pop_region": 0.039071
+  },
+  "stage1_recall_val": {
+    "avg_candidates_per_query": 93.49,
+    "recall@100_total": 0.335171,
+    "recall_g1_user_hist": 0.242378,
+    "recall_g2_i2i_anchor": 0.225078,
+    "recall_g3_i2i_user_recent": 0.199751,
+    "recall_g4_pop_location": 0.053151,
+    "recall_g4_pop_region": 0.037206
+  },
+  "baselines_val": {
+    "popularity_loc_reg": {
+      "n_queries": 34991.0,
+      "ndcg@10": 0.012451,
+      "hit_rate@10": 0.038981,
+      "recall@10": 0.022475,
+      "recall@50": 0.13467,
+      "recall@100": 0.335171
+    },
+    "pure_anchor_i2i": {
+      "n_queries": 34991.0,
+      "ndcg@10": 0.072866,
+      "hit_rate@10": 0.166729,
+      "recall@10": 0.119495,
+      "recall@50": 0.238733,
+      "recall@100": 0.335171
+    },
+    "multi_source_heuristic": {
+      "n_queries": 34991.0,
+      "ndcg@10": 0.15995,
+      "hit_rate@10": 0.300734,
+      "recall@10": 0.217073,
+      "recall@50": 0.295429,
+      "recall@100": 0.335171
+    }
+  },
+  "models_val": {
+    "lgbm_lambdarank": {
+      "n_queries": 34991.0,
+      "ndcg@10": 0.164388,
+      "hit_rate@10": 0.304593,
+      "recall@10": 0.226207,
+      "recall@50": 0.318352,
+      "recall@100": 0.335171
+    },
+    "lgbm_binary": {
+      "n_queries": 34991.0,
+      "ndcg@10": 0.160893,
+      "hit_rate@10": 0.304793,
+      "recall@10": 0.225198,
+      "recall@50": 0.318449,
+      "recall@100": 0.335171
+    },
+    "blend_sweep": {
+      "w_0.00": {
+        "n_queries": 34991.0,
+        "ndcg@10": 0.160893,
+        "hit_rate@10": 0.304793,
+        "recall@10": 0.225198,
+        "recall@50": 0.318449,
+        "recall@100": 0.335171
+      },
+      "w_0.50": {
+        "n_queries": 34991.0,
+        "ndcg@10": 0.163408,
+        "hit_rate@10": 0.302849,
+        "recall@10": 0.226541,
+        "recall@50": 0.318501,
+        "recall@100": 0.335171
+      },
+      "w_0.70": {
+        "n_queries": 34991.0,
+        "ndcg@10": 0.163692,
+        "hit_rate@10": 0.301849,
+        "recall@10": 0.226567,
+        "recall@50": 0.318515,
+        "recall@100": 0.335171
+      },
+      "w_0.85": {
+        "n_queries": 34991.0,
+        "ndcg@10": 0.16394,
+        "hit_rate@10": 0.301878,
+        "recall@10": 0.226724,
+        "recall@50": 0.318466,
+        "recall@100": 0.335171
+      },
+      "w_1.00": {
+        "n_queries": 34991.0,
+        "ndcg@10": 0.164388,
+        "hit_rate@10": 0.304593,
+        "recall@10": 0.226207,
+        "recall@50": 0.318352,
+        "recall@100": 0.335171
+      }
+    },
+    "best_ensemble": {
+      "weight_lambdarank": 1.0,
+      "n_queries": 34991.0,
+      "ndcg@10": 0.164388,
+      "hit_rate@10": 0.304593,
+      "recall@10": 0.226207,
+      "recall@50": 0.318352,
+      "recall@100": 0.335171
+    }
+  },
+  "top_features_gain": [
+    {
+      "feature": "retrieval_score",
+      "gain": 252761.76
+    },
+    {
+      "feature": "user_hist_score",
+      "gain": 151577.61
+    },
+    {
+      "feature": "cand_last_seen_age_h",
+      "gain": 45350.8
+    },
+    {
+      "feature": "i2i_user_recent_score",
+      "gain": 42626.12
+    },
+    {
+      "feature": "user_last_event_age_h",
+      "gain": 40616.4
+    },
+    {
+      "feature": "user_loc_share",
+      "gain": 36554.73
+    },
+    {
+      "feature": "cand_first_seen_age_h",
+      "gain": 33040.75
+    },
+    {
+      "feature": "user_total_events_7d",
+      "gain": 31207.27
+    },
+    {
+      "feature": "cand_views_7d",
+      "gain": 23949.45
+    },
+    {
+      "feature": "user_total_msgs_28d",
+      "gain": 23880.05
+    },
+    {
+      "feature": "cand_trend_24h_vs_7d",
+      "gain": 23665.16
+    },
+    {
+      "feature": "cand_views_28d",
+      "gain": 19869.25
+    },
+    {
+      "feature": "cand_fav_rate_7d",
+      "gain": 18067.71
+    },
+    {
+      "feature": "cand_msg_rate_7d",
+      "gain": 14851.55
+    },
+    {
+      "feature": "cand_views_24h",
+      "gain": 12969.78
+    }
+  ]
+}

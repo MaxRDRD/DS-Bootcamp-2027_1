@@ -1,0 +1,9 @@
+[project]
+name = "i2i-recsys"
+version = "0.1.0"
+description = "Two-stage Item-to-Item Recommender System for Avito ML Bootcamp (DuckDB + LightGBM LambdaRank)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

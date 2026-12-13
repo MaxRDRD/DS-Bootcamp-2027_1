@@ -1,0 +1,137 @@
+{
+  "feature_cols": [
+    "from_user_hist",
+    "from_i2i_anchor",
+    "from_i2i_user_recent",
+    "from_pop_loc",
+    "from_pop_reg",
+    "num_sources",
+    "retrieval_score",
+    "i2i_anchor_score",
+    "i2i_anchor_cosine",
+    "i2i_anchor_msg_score",
+    "i2i_anchor_dir_score",
+    "i2i_anchor_cnt",
+    "i2i_anchor_rank",
+    "i2i_user_recent_score",
+    "i2i_user_recent_hits",
+    "user_viewed_cand",
+    "user_view_cnt_cand",
+    "user_favorited_cand",
+    "user_hist_score",
+    "user_last_event_age_h",
+    "user_cand_dt_to_anchor_h",
+    "same_location",
+    "user_loc_share",
+    "cand_views_24h",
+    "cand_views_7d",
+    "cand_views_28d",
+    "cand_favs_7d",
+    "cand_msgs_7d",
+    "cand_msgs_28d",
+    "cand_msg_rate_7d",
+    "cand_fav_rate_7d",
+    "cand_trend_24h_vs_7d",
+    "cand_last_seen_age_h",
+    "cand_first_seen_age_h",
+    "cand_pop_loc_rank",
+    "cand_pop_reg_rank",
+    "anchor_views_7d",
+    "anchor_msgs_7d",
+    "cand_to_anchor_views_ratio",
+    "user_total_events_7d",
+    "user_total_msgs_28d",
+    "anchor_view_age_h"
+  ],
+  "best_blend_weight_lambdarank": 1.0,
+  "zscore": {
+    "rank_mean": -1.7716968164307592,
+    "rank_std": 1.0781405829270185,
+    "bin_mean": 0.01468362790959553,
+    "bin_std": 0.04549332808124933
+  },
+  "lambdarank_best_iteration": 88,
+  "binary_best_iteration": 99,
+  "top_features_gain": [
+    {
+      "feature": "retrieval_score",
+      "gain": 252761.76
+    },
+    {
+      "feature": "user_hist_score",
+      "gain": 151577.61
+    },
+    {
+      "feature": "cand_last_seen_age_h",
+      "gain": 45350.8
+    },
+    {
+      "feature": "i2i_user_recent_score",
+      "gain": 42626.12
+    },
+    {
+      "feature": "user_last_event_age_h",
+      "gain": 40616.4
+    },
+    {
+      "feature": "user_loc_share",
+      "gain": 36554.73
+    },
+    {
+      "feature": "cand_first_seen_age_h",
+      "gain": 33040.75
+    },
+    {
+      "feature": "user_total_events_7d",
+      "gain": 31207.27
+    },
+    {
+      "feature": "cand_views_7d",
+      "gain": 23949.45
+    },
+    {
+      "feature": "user_total_msgs_28d",
+      "gain": 23880.05
+    },
+    {
+      "feature": "cand_trend_24h_vs_7d",
+      "gain": 23665.16
+    },
+    {
+      "feature": "cand_views_28d",
+      "gain": 19869.25
+    },
+    {
+      "feature": "cand_fav_rate_7d",
+      "gain": 18067.71
+    },
+    {
+      "feature": "cand_msg_rate_7d",
+      "gain": 14851.55
+    },
+    {
+      "feature": "cand_views_24h",
+      "gain": 12969.78
+    },
+    {
+      "feature": "i2i_user_recent_hits",
+      "gain": 8355.9
+    },
+    {
+      "feature": "i2i_anchor_cnt",
+      "gain": 8064.27
+    },
+    {
+      "feature": "user_view_cnt_cand",
+      "gain": 7930.56
+    },
+    {
+      "feature": "i2i_anchor_cosine",
+      "gain": 7471.53
+    },
+    {
+      "feature": "from_i2i_user_recent",
+      "gain": 7311.24
+    }
+  ]
+}

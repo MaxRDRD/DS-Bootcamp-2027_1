@@ -1,0 +1,54 @@
+seed: 42
+
+paths:
+  data_dir: "."
+  artifacts_dir: "artifacts"
+  models_dir: "artifacts/models"
+  reports_dir: "artifacts/reports"
+  duckdb_tmp_dir: "artifacts/duckdb_tmp"
+  answer_path: "answer.csv"
+  answer_extra_path: "answer_extra.csv"
+
+duckdb:
+  memory_limit: "8GB"
+  threads: 4
+  preserve_insertion_order: false
+
+splits:
+  train_cutoff_hours: -48
+  val_cutoff_hours: -24
+  test_cutoff_hours: 0
+  max_train_queries: 35000
+  max_val_queries: 35000
+
+candidates:
+  i2i_window_days: 14
+  max_items_per_user_cat: 25
+  co_visit_window_hours: 48
+  top_i2i_neighbors: 60
+  top_pop_loc: 50
+  top_pop_reg: 60
+  g1_user_hist_limit: 25
+  g2_i2i_anchor_limit: 60
+  g3_recent_seeds: 3
+  g3_i2i_recent_limit: 25
+  g4_pop_loc_limit: 35
+  g4_pop_reg_limit: 25
+  top_k_candidates: 100
+
+training:
+  learning_rate: 0.05
+  num_leaves: 63
+  min_child_samples: 50
+  n_estimators: 1200
+  early_stopping_rounds: 50
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_alpha: 1.0
+  reg_lambda: 5.0
+  blend_weights: [0.0, 0.5, 0.7, 0.85, 1.0]
+
+inference:
+  chunk_size: 50000
+  top_k_output: 10
+  max_answer_mb: 5.0
